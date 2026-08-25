@@ -36,6 +36,11 @@ SOW, RACI, change orders, and acceptance sign-off live in
 Desensitized engagement notes:  
 [`fde-case-library`](https://github.com/charlie-cao/fde-case-library) (private).
 
+## Operating procedures
+
+Day-to-day and event-driven SOPs (kickoff, weekly, go-live, incident, handoff, escalation):  
+[`fde-sop`](https://github.com/charlie-cao/fde-sop) (private).
+
 This delivery kit stays focused on discovery → acceptance → handoff process templates.
 
 ## Quick start
