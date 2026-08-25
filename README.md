@@ -24,8 +24,19 @@
 ## Infra & cost
 
 Hosting path choice, TCO assumptions, and the VPS Compose reference live in the private sibling  
-[`fde-infra-kit`](https://github.com/charlie-cao/fde-infra-kit) (access required).  
-This delivery kit stays focused on discovery → acceptance → handoff.
+[`fde-infra-kit`](https://github.com/charlie-cao/fde-infra-kit) (access required).
+
+## Commercial & scope
+
+SOW, RACI, change orders, and acceptance sign-off live in  
+[`fde-commercial-kit`](https://github.com/charlie-cao/fde-commercial-kit) (private).
+
+## Case library
+
+Desensitized engagement notes:  
+[`fde-case-library`](https://github.com/charlie-cao/fde-case-library) (private).
+
+This delivery kit stays focused on discovery → acceptance → handoff process templates.
 
 ## Quick start
 
