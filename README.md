@@ -21,6 +21,12 @@
 | [`handoff/`](./handoff/) | 交接清单、客户可读架构摘要 |
 | [`scenarios/`](./scenarios/) | 可复用场景卡片 |
 
+## Infra & cost
+
+Hosting path choice, TCO assumptions, and the VPS Compose reference live in the private sibling  
+[`fde-infra-kit`](https://github.com/charlie-cao/fde-infra-kit) (access required).  
+This delivery kit stays focused on discovery → acceptance → handoff.
+
 ## Quick start
 
 1. Copy `discovery/SUCCESS_CRITERIA.template.md` and fill with the customer.
